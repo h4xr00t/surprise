@@ -242,7 +242,7 @@ SOUNDS.TUNE.onended = SOUNDS.MATCH.onended = () => MASTER_TL.play();
 MASTER_TL.addPause('FLAME_ON', () => SOUNDS.MATCH.play());
 MASTER_TL.addPause('LIGHTS_OUT', () => SOUNDS.TUNE.play());
 BTN.addEventListener('click', () => {
-  BTN.setAttribute('disabled', true);
+  BTN.setAttribute('enabled', false);
   MASTER_TL.restart();
 });
 
